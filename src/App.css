@@ -1,38 +1,187 @@
-.App {
-  text-align: center;
+body {
+  font-family: Arial, sans-serif;
+  background-color: #eceff1;
+  margin: 0;
+  color: #222222;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* naglowek */
+.naglowek {
+  background-color: #ffffff;
+  border-bottom: 1px solid #dddddd;
+  padding: 15px 0;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.naglowek-srodek {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.logo {
+  color: #ff5a00;
+  margin: 0;
+  font-size: 26px;
+}
+
+.wyszukiwarka {
+  flex: 1;
+  max-width: 500px;
+  padding: 10px 15px;
+  border: 2px solid #ff5a00;
+  font-size: 15px;
+  outline: none;
+}
+
+.ikona-koszyka {
+  font-size: 16px;
+  background-color: #f8f9fa;
+  padding: 10px 15px;
+  border: 1px solid #dddddd;
+}
+
+/* glowny uklad i lista */
+.kontener {
+  max-width: 1100px;
+  margin: 25px auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.lista-produktow {
+  flex: 3;
   display: flex;
   flex-direction: column;
+  gap: 12px;
+}
+
+.oferta {
+  background-color: #ffffff;
+  padding: 15px;
+  border: 1px solid #e0e0e0;
+  display: flex;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  gap: 20px;
 }
 
-.App-link {
-  color: #61dafb;
+.zdjecie {
+  width: 160px;
+  height: 120px;
+  object-fit: contain;
+  background-color: #ffffff;
+  border: 1px solid #eeeeee;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.opis-oferty {
+  flex: 1;
+}
+
+.tytul {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+  color: #222222;
+}
+
+.cena {
+  margin: 0 0 5px 0;
+  font-size: 22px;
+  font-weight: bold;
+  color: #222222;
+}
+
+.dostawa {
+  margin: 0;
+  font-size: 13px;
+  color: #00a790;
+  font-weight: bold;
+}
+
+.przycisk-dodaj {
+  background-color: #ff5a00;
+  color: #ffffff;
+  border: none;
+  padding: 12px 18px;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.przycisk-dodaj:hover {
+  background-color: #e04e00;
+}
+
+/* koszyk */
+.koszyk {
+  flex: 1;
+  background-color: #ffffff;
+  padding: 20px;
+  border: 1px solid #e0e0e0;
+  position: sticky;
+  top: 20px;
+}
+
+.koszyk h2 {
+  margin-top: 0;
+  font-size: 18px;
+  border-bottom: 1px solid #eeeeee;
+  padding-bottom: 10px;
+}
+
+.pusty-tekst {
+  color: #767676;
+  font-size: 14px;
+}
+
+.wiersz-koszyka {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 14px;
+}
+
+.przycisk-usun {
+  background-color: #eeeeee;
+  color: #333333;
+  border: none;
+  padding: 3px 7px;
+  margin-left: 5px;
+  cursor: pointer;
+}
+
+.przycisk-usun:hover {
+  background-color: #ff4d4d;
+  color: #ffffff;
+}
+
+.podsumowanie {
+  margin-top: 15px;
+}
+
+.suma-wiersz {
+  display: flex;
+  justify-content: space-between;
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.przycisk-kup {
+  background-color: #ff5a00;
+  color: #ffffff;
+  border: none;
+  padding: 12px;
+  width: 100%;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.przycisk-kup:hover {
+  background-color: #e04e00;
 }
