@@ -43,6 +43,41 @@ body {
   border: 1px solid #dddddd;
 }
 
+/* kategorie i sortowanie */
+.pasek-kategorii {
+  max-width: 1100px;
+  margin: 20px auto 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.przycisk-kat {
+  background-color: #ffffff;
+  border: 1px solid #cccccc;
+  padding: 8px 12px;
+  margin-right: 6px;
+  cursor: pointer;
+}
+
+.przycisk-kat:hover {
+  background-color: #ff5a00;
+  color: #ffffff;
+}
+
+.wybor-sortowania {
+  padding: 8px 12px;
+  border: 1px solid #cccccc;
+  background-color: #ffffff;
+}
+
+.kategoria-tekst {
+  margin: 0 0 4px 0;
+  font-size: 12px;
+  color: #767676;
+}
+
 /* glowny uklad i lista */
 .kontener {
   max-width: 1100px;
@@ -75,6 +110,7 @@ body {
   object-fit: contain;
   background-color: #ffffff;
   border: 1px solid #eeeeee;
+  cursor: pointer;
 }
 
 .opis-oferty {
@@ -99,6 +135,15 @@ body {
   font-size: 13px;
   color: #00a790;
   font-weight: bold;
+}
+
+.krotki-opis {
+  margin: 8px 0 0 0;
+  font-size: 13px;
+  color: #555555;
+  background-color: #f8f9fa;
+  padding: 8px;
+  border-left: 3px solid #ff5a00;
 }
 
 .przycisk-dodaj {
